@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaS Warden | GroundLink - 스마트한 SaaS 비용 최적화 솔루션</title>
+    <meta name="description" content="그라운드링크의 SaaS Warden™은 조직 내 무분별한 SaaS 구독 낭비와 퇴사자 유령 계정을 자동으로 감지하고 차단하는 실시간 핀옵스(FinOps) 엔진입니다.">
+    
+    <!-- Open Graph / SEO -->
+    <meta property="og:title" content="SaaS Warden | GroundLink - 핀옵스 솔루션">
+    <meta property="og:description" content="조직의 보이지 않는 IT 구독 누수를 차단하고 자원을 스마트하게 관리하는 디지털 파수꾼, SaaS Warden.">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* Specific Styles for SaaS Warden Page */
+        .warden-hero-section {
+            padding: 180px 0 80px 0;
+            background: linear-gradient(180deg, rgba(59, 130, 246, 0.04) 0%, rgba(248, 250, 252, 0) 100%);
+            position: relative;
+        }
+        
+        .warden-hero-container {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .back-to-home {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            color: var(--color-primary);
+            font-weight: 600;
+            font-size: 0.95rem;
+            margin-bottom: 16px;
+            transition: var(--transition-fast);
+        }
+
+        .back-to-home:hover {
+            transform: translateX(-4px);
+        }
+
+        .warden-feature-tag {
+            background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 8px;
+            display: inline-block;
+        }
+
+        @media (max-width: 992px) {
+            .warden-hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .back-to-home {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Ambient Glow Effects (Bright Theme) -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- Header / Navigation -->
+    <header id="main-header" class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo-link" id="nav-logo-link">
+                <img src="assets/logo.png" alt="GroundLink Logo" class="logo-img" id="nav-logo-img">
+                <span class="logo-text">GroundLink</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="index.html#hero" class="nav-item" id="nav-link-home">Home</a></li>
+                    <li><a href="index.html#features" class="nav-item" id="nav-link-features">Sectors</a></li>
+                    <li><a href="index.html#solutions" class="nav-item" id="nav-link-solutions">Dashboard</a></li>
+                    <li><a href="mwbp-saas-warden.html" class="nav-item active" id="nav-link-warden">SaaS Warden</a></li>
+                    <li><a href="index.html#vision" class="nav-item" id="nav-link-vision">Vision</a></li>
+                    <li><a href="index.html#contact" class="nav-item" id="nav-link-contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="index.html#contact" class="btn btn-primary btn-sm" id="btn-header-cta">상담 문의</a>
+                <button class="mobile-toggle" id="btn-mobile-toggle" aria-label="메뉴 토글">
+                    <span class="bar bar-1"></span>
+                    <span class="bar bar-2"></span>
+                    <span class="bar bar-3"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- SaaS Warden Dedicated Hero Section -->
+        <section class="warden-hero-section">
+            <div class="container warden-hero-container">
+                <div class="hero-text-content">
+                    <a href="index.html" class="back-to-home">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" style="width: 16px; height: 16px;">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+                        </svg>
+                        메인 페이지로 돌아가기
+                    </a>
+                    <div class="warden-feature-tag">SaaS FinOps & IT Security Solution</div>
+                    <h1 class="display-lg">
+                        지출 낭비를 막는<br>디지털 파수꾼,<br><span class="gradient-text">SaaS Warden™</span>
+                    </h1>
+                    <p class="body-md text-secondary">
+                        대다수 조직은 불필요하게 유지되는 IT 구독 권한과 퇴사자의 남겨진 유령 계정에 매달 많은 비용을 낭비하고 있습니다. SaaS Warden은 이러한 보이지 않는 비용 누수를 투명하게 감지하고 차단하는 혁신적 솔루션입니다.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#warden-showcase" class="btn btn-primary" id="btn-warden-hero-primary">라이브 데모 실행</a>
+                        <a href="index.html#contact" class="btn btn-outline" id="btn-warden-hero-secondary">도입 문의하기</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual-content" style="position: relative;">
+                    <div class="content-card" style="padding: 32px; border-radius: var(--rounded-lg); max-width: 420px; box-shadow: var(--card-shadow);">
+                        <div style="font-size: 3rem; margin-bottom: 16px;">🛡️</div>
+                        <h3 style="margin-bottom: 12px; font-size: 1.4rem;">SaaS Warden의 약속</h3>
+                        <p class="body-sm text-secondary" style="margin-bottom: 16px; line-height: 1.6;">
+                            안전한 OAuth 2.0 연동을 통해 전사의 계정 사용 상태를 실시간으로 모니터링합니다. 불필요하게 낭비되는 예산을 발굴하여, 자원의 청지기 정신을 실천하는 지능화된 비용 절감 가이드를 선사합니다.
+                        </p>
+                        <hr style="border: 0; border-top: 1px solid var(--color-border); margin: 16px 0;">
+                        <div style="display: flex; gap: 24px;">
+                            <div>
+                                <span style="display: block; font-size: 1.2rem; font-weight: 700; color: var(--color-primary); font-family: var(--font-display);">Avg 30%</span>
+                                <span style="font-size: 0.75rem; color: var(--color-text-secondary);">구독 비용 감축</span>
+                            </div>
+                            <div>
+                                <span style="display: block; font-size: 1.2rem; font-weight: 700; color: var(--color-secondary); font-family: var(--font-display);">100%</span>
+                                <span style="font-size: 0.75rem; color: var(--color-text-secondary);">퇴사자 유령계정 적발</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SaaS Warden Interactive Showcase Section -->
+        <section id="warden-showcase" class="warden-showcase-section" style="padding: 60px 0 100px 0; border-top: 1px solid var(--color-border);">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-category" id="warden-category">SaaS FinOps Product</span>
+                    <h2 class="section-title" id="warden-title">SaaS Warden™ 라이브 플레이그라운드</h2>
+                    <p class="section-desc body-md text-secondary" id="warden-desc">
+                        조직의 무분별한 SaaS 구독 낭비와 퇴사자 유령 계정을 실시간으로 탐지하는 핀옵스 엔진을 직접 조작해 보세요. 권고 사항을 적용해 보며 낭비 비용 절감 효과를 체감할 수 있습니다.
+                    </p>
+                </div>
+
+                <div class="warden-grid">
+                    <!-- Left: Interactive Dashboard Preview Card -->
+                    <div class="warden-dashboard content-card" id="warden-interactive-card">
+                        <div class="warden-card-header">
+                            <div class="warden-header-left">
+                                <span class="warden-badge-live">LIVE SIMULATION</span>
+                                <h3 class="warden-panel-title">🛡️ SaaS Warden 비용 진단판</h3>
+                            </div>
+                            <div class="warden-header-right">
+                                <span class="warden-data-source">Google Workspace 연동 데모</span>
+                            </div>
+                        </div>
+
+                        <!-- KPI Row -->
+                        <div class="warden-kpi-row">
+                            <div class="warden-kpi-item">
+                                <span class="warden-kpi-label">총 월간 구독료</span>
+                                <span id="warden-kpi-total" class="warden-kpi-val">$10,120</span>
+                                <span class="warden-kpi-sub">총 8개 연동 앱</span>
+                            </div>
+                            <div class="warden-kpi-item">
+                                <span class="warden-kpi-label">유령 계정 낭비 비용</span>
+                                <span id="warden-kpi-wasted" class="warden-kpi-val text-red">$3,810</span>
+                                <span class="warden-kpi-sub text-red">미활성/퇴사자 96명</span>
+                            </div>
+                            <div class="warden-kpi-item">
+                                <span class="warden-kpi-label">최적화 완료 비용</span>
+                                <span id="warden-kpi-optimized" class="warden-kpi-val text-green">$6,310</span>
+                                <span class="warden-kpi-sub">조치 완료 포함</span>
+                            </div>
+                            <div class="warden-kpi-item">
+                                <span class="warden-kpi-label">조치 대기 권고</span>
+                                <span id="warden-kpi-count" class="warden-kpi-val text-blue">4 건</span>
+                                <span class="warden-kpi-sub">원클릭 최적화</span>
+                            </div>
+                        </div>
+
+                        <!-- Celebrate Alert Banner (Hidden by default) -->
+                        <div id="warden-celebrate-banner" class="warden-celebrate-banner hidden">
+                            <div class="celebrate-icon">🎉</div>
+                            <div class="celebrate-text">
+                                <strong>모든 라이선스 최적화 성공!</strong>
+                                <p>총 월 <strong>$1,047</strong> (연간 <strong>$12,564</strong>)의 고정 지출 낭비를 차단했습니다. 자원의 청지기 정신을 완성했습니다.</p>
+                            </div>
+                        </div>
+
+                        <!-- Main Grid Area -->
+                        <div class="warden-inner-grid">
+                            <!-- Recommendations Panel -->
+                            <div class="warden-panel-col">
+                                <div class="warden-panel-subheader">
+                                    <h4>💡 실시간 비용 최적화 처방 (Recommendations)</h4>
+                                </div>
+                                <div class="warden-rec-list">
+                                    <!-- Rec 1: Slack -->
+                                    <div class="warden-rec-item" id="rec-slack" data-savings="330" data-app="Slack">
+                                        <div class="rec-app-logo">💬</div>
+                                        <div class="rec-details">
+                                            <div class="rec-title-group">
+                                                <h5>Slack 미사용 계정 비활성화</h5>
+                                                <span class="badge-difficulty ease">난이도: 낮음</span>
+                                            </div>
+                                            <p class="rec-desc text-secondary">60일 이상 로그인하지 않은 계정 33명 정리</p>
+                                            <span class="rec-savings text-green">월 $330 절감 (연 $3,960)</span>
+                                        </div>
+                                        <button class="btn btn-primary btn-sm btn-apply-rec" data-target="slack">적용</button>
+                                    </div>
+
+                                    <!-- Rec 2: Notion -->
+                                    <div class="warden-rec-item" id="rec-notion" data-savings="336" data-app="Notion">
+                                        <div class="rec-app-logo">📝</div>
+                                        <div class="rec-details">
+                                            <div class="rec-title-group">
+                                                <h5>Notion 퇴사자 계정 삭제</h5>
+                                                <span class="badge-difficulty ease">난이도: 낮음</span>
+                                            </div>
+                                            <p class="rec-desc text-secondary">인사 DB 연동 결과 퇴사자 계정 28개 감지</p>
+                                            <span class="rec-savings text-green">월 $336 절감 (연 $4,032)</span>
+                                        </div>
+                                        <button class="btn btn-primary btn-sm btn-apply-rec" data-target="notion">적용</button>
+                                    </div>
+
+                                    <!-- Rec 3: Figma -->
+                                    <div class="warden-rec-item" id="rec-figma" data-savings="120" data-app="Figma">
+                                        <div class="rec-app-logo">🎨</div>
+                                        <div class="rec-details">
+                                            <div class="rec-title-group">
+                                                <h5>Figma 라이선스 다운그레이드</h5>
+                                                <span class="badge-difficulty normal">난이도: 보통</span>
+                                            </div>
+                                            <p class="rec-desc text-secondary">편집 권한 미사용 8명 뷰어로 강등</p>
+                                            <span class="rec-savings text-green">월 $120 절감 (연 $1,440)</span>
+                                        </div>
+                                        <button class="btn btn-primary btn-sm btn-apply-rec" data-target="figma">적용</button>
+                                    </div>
+
+                                    <!-- Rec 4: Zoom -->
+                                    <div class="warden-rec-item" id="rec-zoom" data-savings="261" data-app="Zoom">
+                                        <div class="rec-app-logo">📹</div>
+                                        <div class="rec-details">
+                                            <div class="rec-title-group">
+                                                <h5>Zoom Pro 미사용 라이선스 해지</h5>
+                                                <span class="badge-difficulty ease">난이도: 낮음</span>
+                                            </div>
+                                            <p class="rec-desc text-secondary">미팅 개설 이력이 없는 Pro 라이선스 29개 해지</p>
+                                            <span class="rec-savings text-green">월 $261 절감 (연 $3,132)</span>
+                                        </div>
+                                        <button class="btn btn-primary btn-sm btn-apply-rec" data-target="zoom">적용</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Ghost Accounts Panel -->
+                            <div class="warden-panel-col">
+                                <div class="warden-panel-subheader">
+                                    <h4>👤 정밀 감사 대상 유령 계정 (Ghost Accounts)</h4>
+                                </div>
+                                <div class="warden-table-wrapper">
+                                    <table class="warden-ghost-table">
+                                        <thead>
+                                            <tr>
+                                                <th>사용자명</th>
+                                                <th>대상 앱</th>
+                                                <th>상태</th>
+                                                <th>월 구독료</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr class="ghost-row" data-app="Slack">
+                                                <td>
+                                                    <strong>이지영</strong>
+                                                    <span class="text-secondary body-sm block">jy.lee@groundlink.com</span>
+                                                </td>
+                                                <td><span class="app-tag font-display">💬 Slack</span></td>
+                                                <td><span class="status-tag tag-warning">60일+ 미접속</span></td>
+                                                <td class="text-danger font-display">$10</td>
+                                            </tr>
+                                            <tr class="ghost-row" data-app="Notion">
+                                                <td>
+                                                    <strong>김성훈</strong>
+                                                    <span class="text-secondary body-sm block">sh.kim@groundlink.com</span>
+                                                </td>
+                                                <td><span class="app-tag font-display">📝 Notion</span></td>
+                                                <td><span class="status-tag tag-danger">퇴사자</span></td>
+                                                <td class="text-danger font-display">$12</td>
+                                            </tr>
+                                            <tr class="ghost-row" data-app="Figma">
+                                                <td>
+                                                    <strong>박민수</strong>
+                                                    <span class="text-secondary body-sm block">ms.park@groundlink.com</span>
+                                                </td>
+                                                <td><span class="app-tag font-display">🎨 Figma</span></td>
+                                                <td><span class="status-tag tag-warning">30일+ 미접속</span></td>
+                                                <td class="text-danger font-display">$45</td>
+                                            </tr>
+                                            <tr class="ghost-row" data-app="Zoom">
+                                                <td>
+                                                    <strong>최다혜</strong>
+                                                    <span class="text-secondary body-sm block">dh.choi@groundlink.com</span>
+                                                </td>
+                                                <td><span class="app-tag font-display">📹 Zoom</span></td>
+                                                <td><span class="status-tag tag-danger">퇴사자</span></td>
+                                                <td class="text-danger font-display">$9</td>
+                                            </tr>
+                                            <tr class="ghost-row" data-app="Notion">
+                                                <td>
+                                                    <strong>정지원</strong>
+                                                    <span class="text-secondary body-sm block">jw.jung@groundlink.com</span>
+                                                </td>
+                                                <td><span class="app-tag font-display">📝 Notion</span></td>
+                                                <td><span class="status-tag tag-danger">퇴사자</span></td>
+                                                <td class="text-danger font-display">$12</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Product Value Details -->
+                    <div class="warden-features-details" id="warden-details-content">
+                        <span class="section-category">The Digital Steward</span>
+                        <h2 class="section-title">자원의 청지기 정신을 담은 SaaS 비용 최적화</h2>
+                        <p class="body-md text-secondary">
+                            대다수 조직은 불필요한 SaaS 라이선스와 퇴사자의 남겨진 계정에 과금되는 비용을 간과합니다. SaaS Warden은 이 보이지 않는 누수를 차단하고 조직의 자원을 투명하게 관리하는 디지털 파수꾼(Warden)입니다.
+                        </p>
+                        
+                        <ul class="solutions-list">
+                            <li>
+                                <div class="checkmark-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <strong>유령 계정 완벽 차단 (Ghost Account Detection)</strong>
+                                    <p class="text-secondary body-sm">퇴사자 및 휴면 계정의 자동 식별을 통해 정보 유출 위험을 없애고 즉각적으로 지출을 감축합니다.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="checkmark-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <strong>안전한 읽기 전용 OAuth 2.0 연동</strong>
+                                    <p class="text-secondary body-sm">Google Workspace Admin SDK와 백엔드 없이 연동하여, 추가 계정 정보 유출 없이 전사 라이선스 상태를 실시간 안전하게 가져옵니다.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="checkmark-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <strong>원클릭 핀옵스 처방 (One-click Prescriptions)</strong>
+                                    <p class="text-secondary body-sm">부서별 사용 분석 및 예산 목표 설정을 기반으로 최적의 비용 다운그레이드 경로를 자동 추천 및 원클릭 적용합니다.</p>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <div class="warden-cta-box" style="margin-top: 32px;">
+                            <a href="index.html#contact" class="btn btn-primary" id="btn-warden-cta">SaaS Warden 도입 및 컨설팅 문의</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Success Toast (Hidden initially) -->
+        <div id="warden-toast-container" class="warden-toast-container"></div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="main-footer" class="footer-section">
+        <div class="container footer-container">
+            <div class="footer-branding">
+                <a href="index.html" class="logo-link" id="footer-logo-link">
+                    <img src="assets/logo.png" alt="GroundLink Logo" class="logo-img" id="footer-logo-img">
+                    <span class="logo-text">GroundLink</span>
+                </a>
+                <p class="body-sm text-secondary footer-slogan">
+                    대지의 가치(Ground)와 혁신 기술(Link)의 융합 플랫폼
+                </p>
+            </div>
+            
+            <div class="footer-links-grid">
+                <div class="footer-links-col">
+                    <h4>Business Areas</h4>
+                    <ul>
+                        <li><a href="index.html#features" id="foot-link-re">부동산 개발 및 매매/임대</a></li>
+                        <li><a href="index.html#features" id="foot-link-sf">시설 농업 (스마트팜)</a></li>
+                        <li><a href="mwbp-saas-warden.html" id="foot-link-ai">경영컨설팅 및 SaaS Warden</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="index.html#vision" id="foot-link-vision">Vision</a></li>
+                        <li><a href="index.html#contact" id="foot-link-contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p class="body-sm text-secondary">&copy; 2026 GroundLink Co., Ltd. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Interactivity Script -->
+    <script src="app.js?v=2"></script>
+</body>
+</html>
